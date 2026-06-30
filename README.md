@@ -1,4 +1,8 @@
-## Hi there 👋
+<img width="374" height="211" alt="himiko-himiko-toga" src="https://github.com/user-attachments/assets/9ae269df-4e36-4695-86ab-60ba94114669" />
+
+<img width="736" height="736" alt="be48d5778374b87c91b659169351bebd" src="https://github.com/user-attachments/assets/49773856-a51a-40fb-a8c0-84b83187bd83" />
+<img width="996" height="625" alt="spoilers-himiko-toga-manga-panels-v0-qs0tov8fqzdd1" src="https://github.com/user-attachments/assets/2ba55f42-5c6d-45d9-8820-2ce41ced9fe3" />
+<img width="498" height="281" alt="himiko-himiko-toga (1)" src="https://github.com/user-attachments/assets/2eb7e8f9-88e7-4305-92f4-abb0f42e1ea1" />
 
 <!--
 **hiimiiko/hiimiiko** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
